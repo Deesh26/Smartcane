@@ -1,0 +1,10 @@
+person
+door
+chair
+table
+water spill
+elevator
+stairs
+washroom
+exit sign
+drink fountain

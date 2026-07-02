@@ -1,0 +1,11 @@
+{
+    "find_all_people": 1,
+    "shutdown": 1,
+    "start_face_recognition": 1,
+    "find_object": 1,
+    "count_object": 1,
+    "detect_person": 1,
+    "filter_object": 1,
+    "confirm_yes": 1,
+    "confirm_no": 1
+}

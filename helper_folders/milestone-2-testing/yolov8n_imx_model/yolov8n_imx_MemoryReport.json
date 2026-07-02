@@ -1,0 +1,22 @@
+{
+  "Memory Report": {
+    "Name": "yolov8n_imx",
+    "Runtime Memory Physical Size": "5.27MB",
+    "Model Memory Physical Size": "2.65MB",
+    "Reserved Memory": "1.00KB",
+    "Memory Usage": "7.92MB",
+    "Total Memory Available On Chip": "8.00MB",
+    "Memory Utilization": "100%",
+    "Fit In Chip": true,
+    "Input Persistent": false,
+    "Networks": [
+      {
+        "Hash": "yolov8n_imx",
+        "Name": "yolov8n_imx",
+        "Runtime Memory Physical Size": "5.27MB",
+        "Model Memory Physical Size": "2.65MB",
+        "Input Persistence Cost": "0B"
+      }
+    ]
+  }
+}

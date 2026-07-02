@@ -1,0 +1,107 @@
+[2026-06-04 10:55:26.867] [41548] [HailoRT] [info] [vdevice.cpp:523] [create] Creating vdevice with params: device_count: 1, scheduling_algorithm: NONE, multi_process_service: false
+[2026-06-04 10:55:26.879] [41548] [HailoRT] [info] [device.cpp:49] [Device] OS Version: Linux 6.12.47+rpt-rpi-2712 #1 SMP PREEMPT Debian 1:6.12.47-1+rpt1~bookworm (2025-09-16) aarch64
+[2026-06-04 10:55:26.881] [41548] [HailoRT] [info] [control.cpp:108] [control__parse_identify_results] firmware_version is: 4.20.0
+[2026-06-04 10:55:26.881] [41548] [HailoRT] [info] [vdevice.cpp:651] [create] VDevice Infos: 0001:01:00.0
+[2026-06-04 10:55:26.887] [41548] [HailoRT] [info] [internal_buffer_manager.cpp:202] [print_execution_results] Default Internal buffer planner failed to meet requirements
+[2026-06-04 10:55:26.887] [41548] [HailoRT] [info] [internal_buffer_manager.cpp:212] [print_execution_results] Default Internal buffer planner executed successfully
+[2026-06-04 10:55:26.894] [41548] [HailoRT] [info] [device_internal.cpp:57] [configure] Configuring HEF took 12.1571 milliseconds
+[2026-06-04 10:55:26.894] [41548] [HailoRT] [info] [vdevice.cpp:749] [configure] Configuring HEF on VDevice took 12.495897 milliseconds
+[2026-06-04 10:55:26.896] [41548] [HailoRT] [info] [control.cpp:108] [control__parse_identify_results] firmware_version is: 4.20.0
+[2026-06-04 10:55:26.897] [41548] [HailoRT] [info] [control.cpp:108] [control__parse_identify_results] firmware_version is: 4.20.0
+[2026-06-04 10:55:26.898] [41548] [HailoRT] [info] [core_op.cpp:156] [activate] Activating arcface_mobilefacenet took 0.227259 milliseconds. Note that the function is asynchronous and thus the network is not fully activated yet.
+[2026-06-04 10:55:26.898] [41548] [HailoRT] [info] [core_op.cpp:156] [activate] Activating arcface_mobilefacenet took 0.241519 milliseconds. Note that the function is asynchronous and thus the network is not fully activated yet.
+[2026-06-04 10:55:26.900] [41548] [HailoRT] [info] [control.cpp:108] [control__parse_identify_results] firmware_version is: 4.20.0
+[2026-06-04 10:55:26.901] [41548] [HailoRT] [info] [control.cpp:108] [control__parse_identify_results] firmware_version is: 4.20.0
+[2026-06-04 10:55:26.901] [41548] [HailoRT] [info] [edge_elements.cpp:52] [create] Created (HwWriteEl1arcface_mobilefacenet/input_layer1 | hw_frame_size: 37632)
+[2026-06-04 10:55:26.901] [41548] [HailoRT] [info] [vstream.cpp:754] [InputVStreamImpl] Creating arcface_mobilefacenet/input_layer1...
+[2026-06-04 10:55:26.901] [41548] [HailoRT] [info] [vstream_builder.cpp:102] [create_inputs] Input pipeline 'arcface_mobilefacenet/input_layer1': (HwWriteEl1arcface_mobilefacenet/input_layer1 | hw_frame_size: 37632) >> HW
+[2026-06-04 10:55:26.901] [41548] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl0arcface_mobilefacenet/fc1 | hw_frame_size: 512)
+[2026-06-04 10:55:26.901] [41548] [HailoRT] [info] [queue_elements.cpp:800] [create] Created (UserBuffQEl0arcface_mobilefacenet/fc1 | timeout: 10s)
+[2026-06-04 10:55:26.901] [41548] [HailoRT] [info] [vstream.cpp:1114] [OutputVStreamImpl] Creating arcface_mobilefacenet/fc1...
+[2026-06-04 10:55:26.901] [41548] [HailoRT] [info] [vstream_builder.cpp:220] [create_outputs] Output pipeline 'arcface_mobilefacenet/fc1': HW >> (HwReadEl0arcface_mobilefacenet/fc1 | hw_frame_size: 512) >> (UserBuffQEl0arcface_mobilefacenet/fc1 | timeout: 10s)
+[2026-06-04 10:55:31.901] [41566] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0001:01:00.0)
+[2026-06-04 10:55:31.901] [41570] [HailoRT] [info] [vdevice_native_stream.cpp:142] [write_impl] Failed write to stream arcface_mobilefacenet/input_layer1 (device: 0001:01:00.0) with status=HAILO_STREAM_ABORT(63)
+[2026-06-04 10:55:31.901] [41566] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2026-06-04 10:55:31.901] [41570] [HailoRT] [info] [edge_elements.cpp:87] [run_push] Failed to send on input stream InputStream(index=1, name=arcface_mobilefacenet/input_layer1) because stream was aborted
+[2026-06-04 10:55:31.901] [41570] [HailoRT] [info] [vstream.cpp:778] [write] Sending to VStream was aborted!
+[2026-06-04 10:55:31.901] [41566] [HailoRT] [info] [queue_elements.cpp:867] [run_in_thread] run_pull of UserBuffQEl0arcface_mobilefacenet/fc1 was aborted!
+[2026-06-04 10:55:31.901] [41569] [HailoRT] [info] [queue_elements.cpp:834] [run_pull] Shutdown event was signaled in dequeue of queue element UserBuffQEl0arcface_mobilefacenet/fc1!
+[2026-06-04 10:55:31.901] [41569] [HailoRT] [info] [vstream.cpp:1138] [read] Receiving to VStream was shutdown!
+[2026-06-04 10:55:31.907] [41566] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element UserBuffQEl0arcface_mobilefacenet/fc1 is not running anymore, exiting..
+[2026-06-04 10:55:31.907] [41548] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element UserBuffQEl0arcface_mobilefacenet/fc1 has 0 frames in his Queue on destruction
+[2026-06-04 10:55:31.907] [41548] [HailoRT] [info] [core_op.cpp:186] [deactivate] Deactivating took 0.003315 ms
+[2026-06-04 10:55:31.907] [41548] [HailoRT] [info] [core_op.cpp:186] [deactivate] Deactivating took 0.01037 ms
+[2026-06-04 10:56:00.402] [41731] [HailoRT] [info] [vdevice.cpp:523] [create] Creating vdevice with params: device_count: 1, scheduling_algorithm: NONE, multi_process_service: false
+[2026-06-04 10:56:00.414] [41731] [HailoRT] [info] [device.cpp:49] [Device] OS Version: Linux 6.12.47+rpt-rpi-2712 #1 SMP PREEMPT Debian 1:6.12.47-1+rpt1~bookworm (2025-09-16) aarch64
+[2026-06-04 10:56:00.416] [41731] [HailoRT] [info] [control.cpp:108] [control__parse_identify_results] firmware_version is: 4.20.0
+[2026-06-04 10:56:00.416] [41731] [HailoRT] [info] [vdevice.cpp:651] [create] VDevice Infos: 0001:01:00.0
+[2026-06-04 10:56:00.422] [41731] [HailoRT] [info] [internal_buffer_manager.cpp:202] [print_execution_results] Default Internal buffer planner failed to meet requirements
+[2026-06-04 10:56:00.422] [41731] [HailoRT] [info] [internal_buffer_manager.cpp:212] [print_execution_results] Default Internal buffer planner executed successfully
+[2026-06-04 10:56:00.429] [41731] [HailoRT] [info] [device_internal.cpp:57] [configure] Configuring HEF took 12.097544 milliseconds
+[2026-06-04 10:56:00.429] [41731] [HailoRT] [info] [vdevice.cpp:749] [configure] Configuring HEF on VDevice took 12.421027 milliseconds
+[2026-06-04 10:56:00.431] [41731] [HailoRT] [info] [control.cpp:108] [control__parse_identify_results] firmware_version is: 4.20.0
+[2026-06-04 10:56:00.432] [41731] [HailoRT] [info] [control.cpp:108] [control__parse_identify_results] firmware_version is: 4.20.0
+[2026-06-04 10:56:00.432] [41731] [HailoRT] [info] [core_op.cpp:156] [activate] Activating arcface_mobilefacenet took 0.195408 milliseconds. Note that the function is asynchronous and thus the network is not fully activated yet.
+[2026-06-04 10:56:00.432] [41731] [HailoRT] [info] [core_op.cpp:156] [activate] Activating arcface_mobilefacenet took 0.207574 milliseconds. Note that the function is asynchronous and thus the network is not fully activated yet.
+[2026-06-04 10:56:00.433] [41731] [HailoRT] [info] [control.cpp:108] [control__parse_identify_results] firmware_version is: 4.20.0
+[2026-06-04 10:56:00.434] [41731] [HailoRT] [info] [control.cpp:108] [control__parse_identify_results] firmware_version is: 4.20.0
+[2026-06-04 10:56:00.434] [41731] [HailoRT] [info] [edge_elements.cpp:52] [create] Created (HwWriteEl1arcface_mobilefacenet/input_layer1 | hw_frame_size: 37632)
+[2026-06-04 10:56:00.434] [41731] [HailoRT] [info] [vstream.cpp:754] [InputVStreamImpl] Creating arcface_mobilefacenet/input_layer1...
+[2026-06-04 10:56:00.435] [41731] [HailoRT] [info] [vstream_builder.cpp:102] [create_inputs] Input pipeline 'arcface_mobilefacenet/input_layer1': (HwWriteEl1arcface_mobilefacenet/input_layer1 | hw_frame_size: 37632) >> HW
+[2026-06-04 10:56:00.435] [41731] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl0arcface_mobilefacenet/fc1 | hw_frame_size: 512)
+[2026-06-04 10:56:00.435] [41731] [HailoRT] [info] [queue_elements.cpp:800] [create] Created (UserBuffQEl0arcface_mobilefacenet/fc1 | timeout: 10s)
+[2026-06-04 10:56:00.435] [41731] [HailoRT] [info] [vstream.cpp:1114] [OutputVStreamImpl] Creating arcface_mobilefacenet/fc1...
+[2026-06-04 10:56:00.435] [41731] [HailoRT] [info] [vstream_builder.cpp:220] [create_outputs] Output pipeline 'arcface_mobilefacenet/fc1': HW >> (HwReadEl0arcface_mobilefacenet/fc1 | hw_frame_size: 512) >> (UserBuffQEl0arcface_mobilefacenet/fc1 | timeout: 10s)
+[2026-06-04 10:56:05.435] [41751] [HailoRT] [info] [vdevice_native_stream.cpp:142] [write_impl] Failed write to stream arcface_mobilefacenet/input_layer1 (device: 0001:01:00.0) with status=HAILO_STREAM_ABORT(63)
+[2026-06-04 10:56:05.435] [41751] [HailoRT] [info] [edge_elements.cpp:87] [run_push] Failed to send on input stream InputStream(index=1, name=arcface_mobilefacenet/input_layer1) because stream was aborted
+[2026-06-04 10:56:05.435] [41751] [HailoRT] [info] [vstream.cpp:778] [write] Sending to VStream was aborted!
+[2026-06-04 10:56:05.435] [41747] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0001:01:00.0)
+[2026-06-04 10:56:05.435] [41747] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2026-06-04 10:56:05.435] [41747] [HailoRT] [info] [queue_elements.cpp:867] [run_in_thread] run_pull of UserBuffQEl0arcface_mobilefacenet/fc1 was aborted!
+[2026-06-04 10:56:05.435] [41750] [HailoRT] [info] [queue_elements.cpp:834] [run_pull] Shutdown event was signaled in dequeue of queue element UserBuffQEl0arcface_mobilefacenet/fc1!
+[2026-06-04 10:56:05.435] [41750] [HailoRT] [info] [vstream.cpp:1138] [read] Receiving to VStream was shutdown!
+[2026-06-04 10:56:05.441] [41747] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element UserBuffQEl0arcface_mobilefacenet/fc1 is not running anymore, exiting..
+[2026-06-04 10:56:05.441] [41731] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element UserBuffQEl0arcface_mobilefacenet/fc1 has 0 frames in his Queue on destruction
+[2026-06-04 10:56:05.441] [41731] [HailoRT] [info] [core_op.cpp:186] [deactivate] Deactivating took 0.003389 ms
+[2026-06-04 10:56:05.441] [41731] [HailoRT] [info] [core_op.cpp:186] [deactivate] Deactivating took 0.016149 ms
+[2026-06-04 11:12:54.365] [50643] [HailoRT] [info] [vdevice.cpp:523] [create] Creating vdevice with params: device_count: 1, scheduling_algorithm: NONE, multi_process_service: false
+[2026-06-04 11:12:54.365] [50643] [HailoRT] [info] [device.cpp:49] [Device] OS Version: Linux 6.12.47+rpt-rpi-2712 #1 SMP PREEMPT Debian 1:6.12.47-1+rpt1~bookworm (2025-09-16) aarch64
+[2026-06-04 11:12:54.366] [50643] [HailoRT] [info] [control.cpp:108] [control__parse_identify_results] firmware_version is: 4.20.0
+[2026-06-04 11:12:54.388] [50643] [HailoRT] [error] [vdevice.cpp:820] [create_devices] CHECK failed - Failed to create vdevice. there are not enough free devices. requested: 1, found: 0
+[2026-06-04 11:12:54.388] [50643] [HailoRT] [error] [vdevice.cpp:631] [create] CHECK_SUCCESS failed with status=HAILO_OUT_OF_PHYSICAL_DEVICES(74)
+[2026-06-04 11:12:54.389] [50643] [HailoRT] [error] [shared_resource_manager.hpp:81] [register_resource] CHECK_SUCCESS failed with status=HAILO_OUT_OF_PHYSICAL_DEVICES(74)
+[2026-06-04 11:12:54.389] [50643] [HailoRT] [error] [vdevice.cpp:132] [create] CHECK_SUCCESS failed with status=HAILO_OUT_OF_PHYSICAL_DEVICES(74)
+[2026-06-04 11:12:54.389] [50643] [HailoRT] [error] [vdevice.cpp:554] [create] CHECK_SUCCESS failed with status=HAILO_OUT_OF_PHYSICAL_DEVICES(74)
+[2026-06-04 11:19:09.115] [53314] [HailoRT] [info] [vdevice.cpp:523] [create] Creating vdevice with params: device_count: 1, scheduling_algorithm: NONE, multi_process_service: false
+[2026-06-04 11:19:09.126] [53314] [HailoRT] [info] [device.cpp:49] [Device] OS Version: Linux 6.12.47+rpt-rpi-2712 #1 SMP PREEMPT Debian 1:6.12.47-1+rpt1~bookworm (2025-09-16) aarch64
+[2026-06-04 11:19:09.129] [53314] [HailoRT] [info] [control.cpp:108] [control__parse_identify_results] firmware_version is: 4.20.0
+[2026-06-04 11:19:09.129] [53314] [HailoRT] [info] [vdevice.cpp:651] [create] VDevice Infos: 0001:01:00.0
+[2026-06-04 11:19:09.134] [53314] [HailoRT] [info] [internal_buffer_manager.cpp:202] [print_execution_results] Default Internal buffer planner failed to meet requirements
+[2026-06-04 11:19:09.134] [53314] [HailoRT] [info] [internal_buffer_manager.cpp:212] [print_execution_results] Default Internal buffer planner executed successfully
+[2026-06-04 11:19:09.141] [53314] [HailoRT] [info] [device_internal.cpp:57] [configure] Configuring HEF took 11.621287 milliseconds
+[2026-06-04 11:19:09.141] [53314] [HailoRT] [info] [vdevice.cpp:749] [configure] Configuring HEF on VDevice took 11.956548 milliseconds
+[2026-06-04 11:19:09.143] [53314] [HailoRT] [info] [control.cpp:108] [control__parse_identify_results] firmware_version is: 4.20.0
+[2026-06-04 11:19:09.145] [53314] [HailoRT] [info] [control.cpp:108] [control__parse_identify_results] firmware_version is: 4.20.0
+[2026-06-04 11:19:09.146] [53314] [HailoRT] [info] [core_op.cpp:156] [activate] Activating arcface_mobilefacenet took 0.352649 milliseconds. Note that the function is asynchronous and thus the network is not fully activated yet.
+[2026-06-04 11:19:09.146] [53314] [HailoRT] [info] [core_op.cpp:156] [activate] Activating arcface_mobilefacenet took 0.381038 milliseconds. Note that the function is asynchronous and thus the network is not fully activated yet.
+[2026-06-04 11:19:09.148] [53314] [HailoRT] [info] [control.cpp:108] [control__parse_identify_results] firmware_version is: 4.20.0
+[2026-06-04 11:19:09.149] [53314] [HailoRT] [info] [control.cpp:108] [control__parse_identify_results] firmware_version is: 4.20.0
+[2026-06-04 11:19:09.149] [53314] [HailoRT] [info] [edge_elements.cpp:52] [create] Created (HwWriteEl1arcface_mobilefacenet/input_layer1 | hw_frame_size: 37632)
+[2026-06-04 11:19:09.149] [53314] [HailoRT] [info] [vstream.cpp:754] [InputVStreamImpl] Creating arcface_mobilefacenet/input_layer1...
+[2026-06-04 11:19:09.149] [53314] [HailoRT] [info] [vstream_builder.cpp:102] [create_inputs] Input pipeline 'arcface_mobilefacenet/input_layer1': (HwWriteEl1arcface_mobilefacenet/input_layer1 | hw_frame_size: 37632) >> HW
+[2026-06-04 11:19:09.149] [53314] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl0arcface_mobilefacenet/fc1 | hw_frame_size: 512)
+[2026-06-04 11:19:09.149] [53314] [HailoRT] [info] [queue_elements.cpp:800] [create] Created (UserBuffQEl0arcface_mobilefacenet/fc1 | timeout: 10s)
+[2026-06-04 11:19:09.149] [53314] [HailoRT] [info] [vstream.cpp:1114] [OutputVStreamImpl] Creating arcface_mobilefacenet/fc1...
+[2026-06-04 11:19:09.149] [53314] [HailoRT] [info] [vstream_builder.cpp:220] [create_outputs] Output pipeline 'arcface_mobilefacenet/fc1': HW >> (HwReadEl0arcface_mobilefacenet/fc1 | hw_frame_size: 512) >> (UserBuffQEl0arcface_mobilefacenet/fc1 | timeout: 10s)
+[2026-06-04 11:19:14.150] [53334] [HailoRT] [info] [vdevice_native_stream.cpp:142] [write_impl] Failed write to stream arcface_mobilefacenet/input_layer1 (device: 0001:01:00.0) with status=HAILO_STREAM_ABORT(63)
+[2026-06-04 11:19:14.150] [53330] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0001:01:00.0)
+[2026-06-04 11:19:14.150] [53330] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2026-06-04 11:19:14.150] [53334] [HailoRT] [info] [edge_elements.cpp:87] [run_push] Failed to send on input stream InputStream(index=1, name=arcface_mobilefacenet/input_layer1) because stream was aborted
+[2026-06-04 11:19:14.150] [53330] [HailoRT] [info] [queue_elements.cpp:867] [run_in_thread] run_pull of UserBuffQEl0arcface_mobilefacenet/fc1 was aborted!
+[2026-06-04 11:19:14.150] [53334] [HailoRT] [info] [vstream.cpp:778] [write] Sending to VStream was aborted!
+[2026-06-04 11:19:14.150] [53333] [HailoRT] [info] [queue_elements.cpp:834] [run_pull] Shutdown event was signaled in dequeue of queue element UserBuffQEl0arcface_mobilefacenet/fc1!
+[2026-06-04 11:19:14.150] [53333] [HailoRT] [info] [vstream.cpp:1138] [read] Receiving to VStream was shutdown!
+[2026-06-04 11:19:14.155] [53330] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element UserBuffQEl0arcface_mobilefacenet/fc1 is not running anymore, exiting..
+[2026-06-04 11:19:14.155] [53314] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element UserBuffQEl0arcface_mobilefacenet/fc1 has 0 frames in his Queue on destruction
+[2026-06-04 11:19:14.155] [53314] [HailoRT] [info] [core_op.cpp:186] [deactivate] Deactivating took 0.00337 ms
+[2026-06-04 11:19:14.155] [53314] [HailoRT] [info] [core_op.cpp:186] [deactivate] Deactivating took 0.010796 ms
