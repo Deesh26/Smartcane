@@ -1,0 +1,1 @@
+pipeline(speech+face+ocr)copy_v3.py

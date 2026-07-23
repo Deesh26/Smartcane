@@ -17,7 +17,7 @@
   "max_recording_duration": 60,
   "max_interval_between_recordings": 30,
   "max_recordings": 1,
-  "program_duration_limit": 60,
+  "program_duration_limit": 3600,
   "fps_calculator_buffer_size": 50,
   "tts_model_path": "/home/smartcane/Documents/helper_folders/tts-voices/en_US-ryan-medium.onnx",
   "tts_inter_word_delay": 0.5,

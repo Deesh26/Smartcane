@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+tts_trials/
+
+# Logs and debug files
+*.log
+full_detection_debug.txt
+spoken_detections.txt
+latency_logs/
+
+# Vosk models should not be pushed
+vosk_models/
+
+# Optional: avoid uploading personal face embeddings
+face_db/embeddings.json
